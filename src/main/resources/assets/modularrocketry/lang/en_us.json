@@ -1,13 +1,4 @@
 {
-  "itemGroup.modularrocketry": "Example Mod Tab",
-  "block.modularrocketry.example_block": "Example Block",
-  "item.modularrocketry.example_item": "Example Item",
+  "item.modularrocketry.aluminum_ingot": "Alumium Ingot"
 
-  "modularrocketry.configuration.title": "Modular Rocketry Configs",
-  "modularrocketry.configuration.section.modularrocketry.common.toml": "Modular Rocketry Configs",
-  "modularrocketry.configuration.section.modularrocketry.common.toml.title": "Modular Rocketry Configs",
-  "modularrocketry.configuration.items": "Item List",
-  "modularrocketry.configuration.logDirtBlock": "Log Dirt Block",
-  "modularrocketry.configuration.magicNumberIntroduction": "Magic Number Text",
-  "modularrocketry.configuration.magicNumber": "Magic Number"
 }

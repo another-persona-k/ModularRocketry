@@ -1,4 +1,4 @@
-package com.example.modular;
+package net.another_persona_k.modularrocketry;
 
 import net.minecraft.client.Minecraft;
 import net.neoforged.api.distmarker.Dist;
